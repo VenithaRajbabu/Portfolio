@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="[venitharajbabu.netlify.app](https://venitharajbabu.netlify.app/)/">
+  <a href="venitharajbabu.netlify.app](https://venitharajbabu.netlify.app/">
     🌐 Visit Live Website
   </a>
   &nbsp; | &nbsp;
