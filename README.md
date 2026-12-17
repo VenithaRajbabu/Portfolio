@@ -91,7 +91,7 @@ Open `index.html` in your preferred web browser.
 Explore my personal portfolio website:
 
 **Live Website:**  
-https://clever-faun-9065ad.netlify.app/
+https://venitharajbabu.netlify.app
 
 **GitHub Repository:**  
 https://github.com/VenithaRajbabu/Portfolio
